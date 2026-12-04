@@ -19,11 +19,11 @@
 ## ✍️ Recent posts
 
 <table>
+  <tr><td><a href="https://www.syntaqx.com/posts/product-is-more-than-a-backlog">Product Is More Than a Backlog</a></td><td>Product's job is the problem, and the whole company owns the fix.</td></tr>
   <tr><td><a href="https://www.syntaqx.com/posts/building-it-isnt-owning-it">Building It Isn't Owning It</a></td><td>Anyone can build an app over a weekend now. Owning it is the part that costs.</td></tr>
   <tr><td><a href="https://www.syntaqx.com/posts/weve-been-vibe-coding-this-whole-time">We've Been "Vibe Coding" This Whole Time</a></td><td>Every promotion moved you further from the code. Now every engineer gets a small org chart.</td></tr>
   <tr><td><a href="https://www.syntaqx.com/posts/we-called-it-progress">We Called It Progress</a></td><td>Decades of software that made other people's jobs cheaper. Now it's happening to us.</td></tr>
   <tr><td><a href="https://www.syntaqx.com/posts/control-isnt-success">Control Isn't Success</a></td><td>Shipping a CRM rebuild a year early, then breaking everything else.</td></tr>
-  <tr><td><a href="https://www.syntaqx.com/posts/the-thinking-tax">The Thinking Tax</a></td><td>What goes missing when the tool thinks first.</td></tr>
 </table>
 
 <sub>[All posts →](https://www.syntaqx.com/posts)</sub>
@@ -56,24 +56,29 @@ Long reads that apply the playbook to one industry at a time: how its rules, mon
 
 <table>
   <tr>
+    <td><a href="https://www.syntaqx.com/books/advertising">Advertising</a></td>
     <td><a href="https://www.syntaqx.com/books/banking-and-lending">Banking &amp; Lending</a></td>
     <td><a href="https://www.syntaqx.com/books/commerce">Commerce</a></td>
-    <td><a href="https://www.syntaqx.com/books/field-operations">Field Operations</a></td>
   </tr>
   <tr>
+    <td><a href="https://www.syntaqx.com/books/field-operations">Field Operations</a></td>
     <td><a href="https://www.syntaqx.com/books/gaming">Gaming</a></td>
     <td><a href="https://www.syntaqx.com/books/health-tech">Health Tech</a></td>
-    <td><a href="https://www.syntaqx.com/books/hosting-and-cloud">Hosting &amp; Cloud</a></td>
   </tr>
   <tr>
+    <td><a href="https://www.syntaqx.com/books/hosting-and-cloud">Hosting &amp; Cloud</a></td>
+    <td><a href="https://www.syntaqx.com/books/insurance">Insurance</a></td>
     <td><a href="https://www.syntaqx.com/books/investing-and-digital-assets">Investing &amp; Digital Assets</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://www.syntaqx.com/books/logistics">Logistics &amp; Supply Chain</a></td>
     <td><a href="https://www.syntaqx.com/books/payments">Payments</a></td>
     <td><a href="https://www.syntaqx.com/books/property-tech">Property Tech</a></td>
   </tr>
   <tr>
     <td><a href="https://www.syntaqx.com/books/user-generated-platforms">User-Generated Platforms</a></td>
+    <td><a href="https://www.syntaqx.com/books/workforce">Workforce</a></td>
     <td><a href="https://www.syntaqx.com/books/workplace-and-collaboration">Workplace &amp; Collaboration</a></td>
-    <td></td>
   </tr>
 </table>
 
